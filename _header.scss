@@ -1,0 +1,210 @@
+.header {
+    background-color: #0C0B08;
+
+    &_top {
+        width: 100%;
+        max-width: 1680px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 32px;
+        padding-bottom: 32px;
+
+        &--logo {
+            font-family: Cormorant Upright;
+            font-weight: 700;
+            font-size: 44px;
+            line-height: 130%;
+            letter-spacing: 4%;
+            text-align: center;
+            text-transform: uppercase;
+            color: white;
+        }
+
+        &--box {
+            width: 100%;
+            max-width: 1044px;
+            display: flex;
+            justify-content: space-between;
+            gap: 271px;
+            align-items: center;
+
+            &--nav {
+                width: 100%;
+                max-width: 409px;
+
+                display: flex;
+                gap: 32px;
+                align-items: center;
+
+                &--link {
+                    font-family: Open Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: white;
+                }
+            }
+
+            &--login {
+                width: 100%;
+                max-width: 364px;
+                margin: 0 auto;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                &--text {
+                    font-family: Open Sans;
+                    font-weight: 600;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 5%;
+                    text-transform: capitalize;
+                    color: white;
+                }
+            }
+
+        }
+    }
+
+    &_bottom {
+        width: 100%;
+        max-width: 1680px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+
+        &--box {
+            width: 100%;
+            max-width: 1680px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 48px;
+            margin-bottom: 64px;
+
+            &--left {
+                width: 100%;
+                max-width: 161px;
+                display: flex;
+                justify-content: space-between;
+                transform: rotate(270deg);
+                padding-bottom: 174px;
+
+                &--text {
+                    font-family: Open Sans;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: #FFFFFF;
+                }
+            }
+
+            &--main {
+                width: 100%;
+                max-width: 453px;
+
+                &--text {
+                    font-family: Cormorant Upright;
+                    font-weight: 700;
+                    font-size: 23px;
+                    line-height: 130%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    color: #FFFFFF;
+                    margin-bottom: 8px;
+                }
+
+                &--title {
+                    font-family: Cormorant Upright;
+                    font-weight: 700;
+                    font-size: 90px;
+                    line-height: 130%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    color: #DCCA87;
+                    margin-top: 8px;
+                    margin-bottom: 32px;
+                }
+
+                &--undertext {
+                    font-family: Open Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: #AAAAAA;
+                    margin-bottom: 32px;
+                }
+
+                &--button {
+                    font-family: Cormorant Upright;
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: #0C0B08;
+                    padding: 8px 32px;
+                    background-color: #DCCA87;
+                    cursor: pointer;
+                    border: none;
+                }
+            }
+
+            &--photo {
+                margin-right: 190px;
+            }
+
+            &--right {
+                width: 100%;
+                max-width: 61px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 24px;
+                position: absolute;
+                right: 0;
+                bottom: 0;
+
+                &--text {
+                    font-family: Cormorant Upright;
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    text-transform: uppercase;
+                    color: #DCCA87;
+                }
+            }
+
+            &--date {
+                width: 100%;
+                max-width: 116px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                &--text {
+                    font-family: Cormorant Upright;
+                    font-weight: 600;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    color: #FFFFFF;
+                }
+
+                &--line {
+                    color: #DCCA87;
+                }
+            }
+        }
+    }
+}
